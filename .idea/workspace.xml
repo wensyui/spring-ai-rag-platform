@@ -1,0 +1,247 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CompilerWorkspaceConfiguration">
+    <option name="MAKE_PROJECT_ON_SAVE" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Interface" />
+        <option value="JUnit5 Test Class" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="D:\Program_Files\Java\repository" />
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="userSettingsFile" value="D:\softs\JetBrains\IntelliJ IDEA 2025.2.4\plugins\maven\lib\maven3\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="35e57hyEbbj1nUZoH6fsjioZHYo" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
+    &quot;JUnit.CoursesToolsIntegrationTest.testQuerySchools.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CoursesToolsTest.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CoursesToolsTest.querySchools.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.CoursesToolsTest.saveCourseReservation.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeimaAiApplicationTests.contextLoads.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeimaAiApplicationTests.testEmbedding.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.HeimaAiApplicationTests.testVectorStore.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ISchoolServiceTest.getSchoolById.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.ISchoolServiceTest.testGetSchools.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TestStorage.executor&quot;: &quot;Run&quot;,
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
+    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;Spring Boot.HeimaAiApplication.executor&quot;: &quot;Run&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
+    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
+    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_directory_selection&quot;: &quot;D:/Projects/Java/IdeaProjects/heima-ai/src/test/java&quot;,
+    &quot;last_opened_file_path&quot;: &quot;D:/Projects/Java/IdeaProjects/heima-ai&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;库&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  }
+}</component>
+  <component name="ReactorSettings">
+    <option name="notificationShown" value="true" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\Projects\Java\IdeaProjects\heima-ai" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="com.itheima.ai.service" />
+      <recent name="com.itheima.ai.service.impl" />
+      <recent name="com.itheima.ai.tools" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.HeimaAiApplication">
+    <configuration name="HeimaAiApplicationTests.contextLoads" type="JUnit" factoryName="JUnit" nameIsGenerated="true">
+      <module name="heima-ai" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itheima.ai.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itheima.ai" />
+      <option name="MAIN_CLASS_NAME" value="com.itheima.ai.HeimaAiApplicationTests" />
+      <option name="METHOD_NAME" value="contextLoads" />
+      <option name="TEST_OBJECT" value="method" />
+      <envs>
+        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="APP_ID" value="1" />
+      </envs>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="HeimaAiApplicationTests.testEmbedding" type="JUnit" factoryName="JUnit" nameIsGenerated="true">
+      <module name="heima-ai" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itheima.ai.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itheima.ai" />
+      <option name="MAIN_CLASS_NAME" value="com.itheima.ai.HeimaAiApplicationTests" />
+      <option name="METHOD_NAME" value="testEmbedding" />
+      <option name="TEST_OBJECT" value="method" />
+      <envs>
+        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="APP_ID" value="1" />
+      </envs>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="HeimaAiApplicationTests.testVectorStore" type="JUnit" factoryName="JUnit" nameIsGenerated="true">
+      <module name="heima-ai" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itheima.ai.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itheima.ai" />
+      <option name="MAIN_CLASS_NAME" value="com.itheima.ai.HeimaAiApplicationTests" />
+      <option name="METHOD_NAME" value="testVectorStore" />
+      <option name="TEST_OBJECT" value="method" />
+      <envs>
+        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="APP_ID" value="1" />
+      </envs>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="HeimaAiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../../../Program Files/Java/jdk-17" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <envs>
+        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="APP_ID" value="1" />
+      </envs>
+      <module name="heima-ai" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.itheima.ai.HeimaAiApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-bf35d07a577b-intellij.indexing.shared.core-IU-252.27397.103" />
+        <option value="bundled-js-predefined-d6986cc7102b-3aa1da707db6-JavaScript-IU-252.27397.103" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="StructureViewState">
+    <option name="selectedTab" value="逻辑" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\wensiy\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="" />
+      <created>1763457533955</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1763457533955</updated>
+      <workItem from="1763457535261" duration="3787000" />
+      <workItem from="1763474176437" duration="1028000" />
+      <workItem from="1763514781837" duration="7328000" />
+      <workItem from="1763556699913" duration="6635000" />
+      <workItem from="1763607802266" duration="3119000" />
+      <workItem from="1763626050666" duration="9224000" />
+      <workItem from="1763686849110" duration="4224000" />
+      <workItem from="1763859494953" duration="7013000" />
+      <workItem from="1763944732776" duration="1291000" />
+      <workItem from="1763946115437" duration="264000" />
+      <workItem from="1763946388937" duration="109000" />
+      <workItem from="1763946506914" duration="5072000" />
+      <workItem from="1763970637980" duration="6550000" />
+      <workItem from="1764035568347" duration="9021000" />
+      <workItem from="1764135544494" duration="1038000" />
+      <workItem from="1764204236333" duration="5649000" />
+      <workItem from="1764227037353" duration="2753000" />
+      <workItem from="1764229898075" duration="641000" />
+      <workItem from="1764230553729" duration="196000" />
+      <workItem from="1764230778611" duration="90000" />
+      <workItem from="1764231751110" duration="170000" />
+      <workItem from="1764232069898" duration="7000" />
+      <workItem from="1764232346320" duration="2864000" />
+      <workItem from="1764249578310" duration="446000" />
+      <workItem from="1764290957040" duration="8052000" />
+      <workItem from="1764299914590" duration="257000" />
+      <workItem from="1764326755502" duration="3966000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/test/java/com/itheima/ai/HeimaAiApplicationTests.java</url>
+          <line>47</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

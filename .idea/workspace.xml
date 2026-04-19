@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="" />
+    <list default="true" id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="后端代码" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -21,6 +21,9 @@
         <option value="Class" />
       </list>
     </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
   <component name="MavenImportPreferences">
     <option name="generalSettings">
@@ -42,48 +45,52 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;Downloaded.Files.Path.Enabled&quot;: &quot;false&quot;,
-    &quot;JUnit.CoursesToolsIntegrationTest.testQuerySchools.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CoursesToolsTest.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CoursesToolsTest.querySchools.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.CoursesToolsTest.saveCourseReservation.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.HeimaAiApplicationTests.contextLoads.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.HeimaAiApplicationTests.testEmbedding.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.HeimaAiApplicationTests.testVectorStore.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ISchoolServiceTest.getSchoolById.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.ISchoolServiceTest.testGetSchools.executor&quot;: &quot;Run&quot;,
-    &quot;JUnit.TestStorage.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Repository.Attach.Annotations&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.JavaDocs&quot;: &quot;false&quot;,
-    &quot;Repository.Attach.Sources&quot;: &quot;false&quot;,
-    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
-    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
-    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
-    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;Spring Boot.HeimaAiApplication.executor&quot;: &quot;Run&quot;,
-    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary&quot;: &quot;JUnit5&quot;,
-    &quot;com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5&quot;: &quot;&quot;,
-    &quot;deletionFromPopupRequiresConfirmation&quot;: &quot;false&quot;,
-    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
-    &quot;last_directory_selection&quot;: &quot;D:/Projects/Java/IdeaProjects/heima-ai/src/test/java&quot;,
-    &quot;last_opened_file_path&quot;: &quot;D:/Projects/Java/IdeaProjects/heima-ai&quot;,
-    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
-    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
-    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
-    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
-    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
-    &quot;project.structure.last.edited&quot;: &quot;库&quot;,
-    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
-    &quot;project.structure.side.proportion&quot;: &quot;0.2&quot;,
-    &quot;settings.editor.selected.configurable&quot;: &quot;MavenSettings&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.CoursesToolsIntegrationTest.testQuerySchools.executor": "Run",
+    "JUnit.CoursesToolsTest.executor": "Run",
+    "JUnit.CoursesToolsTest.querySchools.executor": "Run",
+    "JUnit.CoursesToolsTest.saveCourseReservation.executor": "Run",
+    "JUnit.HeimaAiApplicationTests.contextLoads.executor": "Run",
+    "JUnit.HeimaAiApplicationTests.testEmbedding.executor": "Run",
+    "JUnit.HeimaAiApplicationTests.testVectorStore.executor": "Run",
+    "JUnit.ISchoolServiceTest.getSchoolById.executor": "Run",
+    "JUnit.ISchoolServiceTest.testGetSchools.executor": "Run",
+    "JUnit.TestStorage.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "Spring Boot.HeimaAiApplication.executor": "Run",
+    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "deletionFromPopupRequiresConfirmation": "false",
+    "git-widget-placeholder": "master",
+    "junie.onboarding.icon.badge.shown": "true",
+    "kotlin-language-version-configured": "true",
+    "last_directory_selection": "D:/Projects/Java/IdeaProjects/heima-ai/src/test/java",
+    "last_opened_file_path": "D:/Projects/Java/IdeaProjects/heima-ai",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "库",
+    "project.structure.proportion": "0.0",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "MavenSettings",
+    "to.speed.mode.migration.done": "true",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
   <component name="ReactorSettings">
     <option name="notificationShown" value="true" />
   </component>
@@ -223,11 +230,36 @@
       <workItem from="1764290957040" duration="8052000" />
       <workItem from="1764299914590" duration="257000" />
       <workItem from="1764326755502" duration="3966000" />
+      <workItem from="1776564526901" duration="327000" />
     </task>
+    <task id="LOCAL-00001" summary="后端代码">
+      <option name="closed" value="true" />
+      <created>1776564844650</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1776564844650</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="后端代码" />
+    <option name="LAST_COMMIT_MESSAGE" value="后端代码" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

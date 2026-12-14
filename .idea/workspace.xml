@@ -4,7 +4,64 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="后端代码" />
+    <list default="true" id="7fa464f0-9df7-4379-abb3-bcd4807c3e80" name="更改" comment="后端代码">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/index/Bm25Index.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/model/ParsedDocument.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/model/Section.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/parser/DocumentParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/parser/DocxDocumentParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/parser/HeadingAwareSplitter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/parser/PdfDocumentParser.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/retrieval/HttpReranker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/retrieval/HybridRetriever.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/retrieval/Reranker.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/service/DocumentIngestionService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/service/RagService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chat-pdf.json" beforeDir="false" afterPath="$PROJECT_DIR$/chat-pdf.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/chat-pdf.properties" beforeDir="false" afterPath="$PROJECT_DIR$/chat-pdf.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/itheima/ai/config/CommonConfiguration.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/config/CommonConfiguration.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/itheima/ai/controller/PdfController.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/itheima/ai/controller/PdfController.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/resources/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/application.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/application.yaml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/HeimaAiApplication.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/HeimaAiApplication.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/config/CommonConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/config/CommonConfiguration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/config/MvcConfiguration.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/config/MvcConfiguration.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/constant/SystemConstants.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/constant/SystemConstants.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/ChatController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/ChatController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/ChatHistoryController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/ChatHistoryController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/CustomServiceController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/CustomServiceController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/GameController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/GameController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/PdfController.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/controller/PdfController.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/Course.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/Course.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/CourseReservation.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/CourseReservation.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/School.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/po/School.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/query/CourseQuery$Sort.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/query/CourseQuery$Sort.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/query/CourseQuery.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/query/CourseQuery.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/vo/MessageVO$1.class" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/vo/MessageVO.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/vo/MessageVO.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/vo/Result.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/entity/vo/Result.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/CourseMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/CourseMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/CourseReservationMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/CourseReservationMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/SchoolMapper.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/mapper/SchoolMapper.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/ChatHistoryRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/ChatHistoryRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/FileRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/FileRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/InMemoryChatHistoryRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/InMemoryChatHistoryRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/LocalPdfFileRepository.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/repository/LocalPdfFileRepository.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ICourseReservationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ICourseReservationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ICourseService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ICourseService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ISchoolService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/ISchoolService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/CourseReservationServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/CourseReservationServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/CourseServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/CourseServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/SchoolServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/service/impl/SchoolServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/tools/CoursesTools.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/tools/CoursesTools.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/itheima/ai/utils/VectorDistanceUtils.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/itheima/ai/utils/VectorDistanceUtils.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/HeimaAiApplicationTests.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/HeimaAiApplicationTests.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/service/ISchoolServiceTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/service/ISchoolServiceTest.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/tools/CoursesToolsTest.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/test-classes/com/itheima/ai/tools/CoursesToolsTest.class" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -57,7 +114,9 @@
     "JUnit.HeimaAiApplicationTests.testVectorStore.executor": "Run",
     "JUnit.ISchoolServiceTest.getSchoolById.executor": "Run",
     "JUnit.ISchoolServiceTest.testGetSchools.executor": "Run",
+    "JUnit.RAGEvaluationTest.executor": "Run",
     "JUnit.TestStorage.executor": "Run",
+    "JUnit.heima-ai中的eval.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "Repository.Attach.Annotations": "false",
     "Repository.Attach.JavaDocs": "false",
@@ -68,6 +127,7 @@
     "RequestMappingsPanelWidth1": "75",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
     "Spring Boot.HeimaAiApplication.executor": "Run",
     "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
     "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
@@ -101,33 +161,19 @@
     <key name="CreateTestDialog.Recents.Supers">
       <recent name="" />
     </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\Projects\Java\IdeaProjects\heima-ai\src\test\resources\eval" />
+      <recent name="D:\Projects\Java\IdeaProjects\heima-ai\src\test\java\com\itheima\ai" />
+      <recent name="D:\Projects\Java\IdeaProjects\heima-ai\src\test" />
+      <recent name="D:\Projects\Java\IdeaProjects\heima-ai\src\main\java\com\itheima\ai\eval" />
+    </key>
     <key name="CreateTestDialog.RecentsKey">
       <recent name="com.itheima.ai.service" />
       <recent name="com.itheima.ai.service.impl" />
       <recent name="com.itheima.ai.tools" />
     </key>
   </component>
-  <component name="RunManager" selected="Spring Boot.HeimaAiApplication">
-    <configuration name="HeimaAiApplicationTests.contextLoads" type="JUnit" factoryName="JUnit" nameIsGenerated="true">
-      <module name="heima-ai" />
-      <extension name="coverage">
-        <pattern>
-          <option name="PATTERN" value="com.itheima.ai.*" />
-          <option name="ENABLED" value="true" />
-        </pattern>
-      </extension>
-      <option name="PACKAGE_NAME" value="com.itheima.ai" />
-      <option name="MAIN_CLASS_NAME" value="com.itheima.ai.HeimaAiApplicationTests" />
-      <option name="METHOD_NAME" value="contextLoads" />
-      <option name="TEST_OBJECT" value="method" />
-      <envs>
-        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
-        <env name="APP_ID" value="1" />
-      </envs>
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
+  <component name="RunManager" selected="JUnit.RAGEvaluationTest">
     <configuration name="HeimaAiApplicationTests.testEmbedding" type="JUnit" factoryName="JUnit" nameIsGenerated="true">
       <module name="heima-ai" />
       <extension name="coverage">
@@ -141,8 +187,10 @@
       <option name="METHOD_NAME" value="testEmbedding" />
       <option name="TEST_OBJECT" value="method" />
       <envs>
-        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="OPENAI_API_KEY" value="sk-ws-H.YHXPEYX.Npoh.MEYCIQDD1zuEZ48NZ5vQU-ocEm-yYwB5aAGGG69EYVN0akZcGAIhAOc87FPfA_U8V9li98R3OSsgy-xIIymgwtB4wasmPItV" />
         <env name="APP_ID" value="1" />
+        <env name="-Drag.eval.enabled" value="true" />
+        <env name="-Drag.eval.limit" value="5" />
       </envs>
       <method v="2">
         <option name="Make" enabled="true" />
@@ -168,11 +216,42 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <configuration name="RAGEvaluationTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="heima-ai" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.itheima.ai.eval.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.itheima.ai.eval" />
+      <option name="MAIN_CLASS_NAME" value="com.itheima.ai.eval.RAGEvaluationTest" />
+      <option name="METHOD_NAME" value="" />
+      <option name="TEST_OBJECT" value="class" />
+      <envs>
+        <env name="APP_ID" value="1" />
+        <env name="OPENAI_API_KEY" value="sk-ws-H.YHXPEYX.Npoh.MEYCIQDD1zuEZ48NZ5vQU-ocEm-yYwB5aAGGG69EYVN0akZcGAIhAOc87FPfA_U8V9li98R3OSsgy-xIIymgwtB4wasmPItV " />
+        <env name="rag.eval.enabled" value="true" />
+        <env name="rag.eval.generate" value="false" />
+        <env name="rag.eval.limit" value="5" />
+      </envs>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="heima-ai中的eval" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="heima-ai" />
+      <option name="TEST_OBJECT" value="directory" />
+      <dir value="$PROJECT_DIR$/src/test/java/com/itheima/ai/eval" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
     <configuration name="HeimaAiApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="ALTERNATIVE_JRE_PATH" value="$PROJECT_DIR$/../../../../Program Files/Java/jdk-17" />
       <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
       <envs>
-        <env name="OPENAI_API_KEY" value="sk-2ec4827d06ee4e78af75a7a8a5228a00" />
+        <env name="OPENAI_API_KEY" value="sk-ws-H.YHXPEYX.Npoh.MEYCIQDD1zuEZ48NZ5vQU-ocEm-yYwB5aAGGG69EYVN0akZcGAIhAOc87FPfA_U8V9li98R3OSsgy-xIIymgwtB4wasmPItV" />
         <env name="APP_ID" value="1" />
       </envs>
       <module name="heima-ai" />
@@ -181,6 +260,19 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
+    <list>
+      <item itemvalue="JUnit.HeimaAiApplicationTests.testEmbedding" />
+      <item itemvalue="JUnit.HeimaAiApplicationTests.testVectorStore" />
+      <item itemvalue="JUnit.RAGEvaluationTest" />
+      <item itemvalue="JUnit.heima-ai中的eval" />
+      <item itemvalue="Spring Boot.HeimaAiApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.RAGEvaluationTest" />
+        <item itemvalue="JUnit.heima-ai中的eval" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -230,7 +322,13 @@
       <workItem from="1764290957040" duration="8052000" />
       <workItem from="1764299914590" duration="257000" />
       <workItem from="1764326755502" duration="3966000" />
-      <workItem from="1776564526901" duration="327000" />
+      <workItem from="1776564526901" duration="1008000" />
+      <workItem from="1787055350356" duration="3275000" />
+      <workItem from="1789197323667" duration="31000" />
+      <workItem from="1793246423909" duration="9023000" />
+      <workItem from="1793352722991" duration="2670000" />
+      <workItem from="1793451013931" duration="1236000" />
+      <workItem from="1793521154755" duration="8700000" />
     </task>
     <task id="LOCAL-00001" summary="后端代码">
       <option name="closed" value="true" />
@@ -240,7 +338,15 @@
       <option name="project" value="LOCAL" />
       <updated>1776564844650</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="后端代码">
+      <option name="closed" value="true" />
+      <created>1776565042870</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1776565042870</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
